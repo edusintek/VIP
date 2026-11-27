@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EDUSINTEK/VIP · Intensivo de índices sintéticos</title>
-<meta name="description" content="Intensivo + VIP de índices sintéticos con el profe Edu. Clases intensivas desde el lunes 2 de noviembre, 8:00 p.m. (hora Colombia). Aprende a encontrar zonas de entrada.">
+<meta name="description" content="Intensivo + VIP de índices sintéticos con el profe Edu. Clases en vivo, señales y comunidad, paso a paso. Aprende a encontrar zonas de entrada.">
 <meta property="og:title" content="EDUSINTEK/VIP · Intensivo de índices sintéticos">
-<meta property="og:description" content="Clases intensivas + comunidad VIP desde el lunes 2 de noviembre. Aprende a encontrar zonas de entrada con el profe Edu.">
+<meta property="og:description" content="Trading sencillo, paso a paso: clases en vivo + comunidad VIP. Aprende a encontrar zonas de entrada con el profe Edu.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#050912">
 <link rel="icon" href="assets/robot_cabeza_icono.png">
@@ -81,6 +81,17 @@ section{position:relative}
 .cd-box span{font-family:var(--font-mono);font-size:10px;letter-spacing:.22em;color:var(--muted)}
 .cd-label{display:flex;flex-direction:column;justify-content:center;padding-left:6px;font-family:var(--font-mono);font-size:11px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase;line-height:1.7}
 .cd-label strong{color:var(--text)}
+
+/* acceso al grupo gratis en el hero */
+.tg-band{display:flex;align-items:center;gap:16px;max-width:540px;margin:0 0 22px;padding:14px 18px;border:2px solid var(--accent);border-radius:12px;background:linear-gradient(110deg,rgba(64,172,255,.2),rgba(17,26,46,.85) 70%);box-shadow:0 0 30px -6px var(--accent-glow);transition:transform .15s,box-shadow .15s;animation:tgpulse 2.6s ease-in-out infinite}
+.tg-band:hover{transform:translateY(-2px);box-shadow:0 0 40px -4px rgba(64,172,255,.6)}
+.tg-band img{width:48px;height:48px;flex:none}
+.tg-text{flex:1;display:flex;flex-direction:column;line-height:1.3}
+.tg-text b{font-size:19px;font-weight:800}
+.tg-text small{font-size:14.5px;color:var(--muted)}
+.tg-band svg{width:28px;height:28px;flex:none;color:var(--accent)}
+@keyframes tgpulse{50%{box-shadow:0 0 44px -2px rgba(64,172,255,.55)}}
+@media (prefers-reduced-motion:reduce){.tg-band{animation:none}}
 
 /* cinta tipo terminal */
 .ticker{border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--bg);overflow:hidden;position:relative;z-index:2}
@@ -323,7 +334,7 @@ footer.site .row{display:flex;justify-content:space-between;align-items:center;g
   .nav .chip,.hide-sm{display:none}
   .nav .btn{margin-left:auto;padding:9px 14px;font-size:13px}
   .hero{padding-top:28px}
-  .robot-wrap{max-width:300px;margin-bottom:-30px}
+  .robot-wrap{max-width:220px;margin-bottom:-24px}
   .sec{padding:76px 0}
   .quote-big{grid-template-columns:1fr;gap:6px}
   .quote-big .qmark{font-size:80px}
@@ -345,7 +356,10 @@ footer.site .row{display:flex;justify-content:space-between;align-items:center;g
   .flag{font-size:13.5px}
   .mt5-row{padding:12px 14px;font-size:12.5px}
   .mobile-cta{display:block;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(to top,rgba(5,9,18,.98) 60%,rgba(5,9,18,0))}
-  .mobile-cta .btn{width:100%}
+  .mobile-cta{display:flex;gap:8px}
+  .mobile-cta .btn{flex:1;padding:14px 10px;font-size:14.5px}
+  .mobile-cta .btn-tg{flex:0 0 auto;background:#1E2F4D;color:var(--text);border:2px solid var(--accent)}
+  .mobile-cta .btn-tg img{width:22px;height:22px}
 }
 </style>
 </head>
@@ -358,7 +372,7 @@ footer.site .row{display:flex;justify-content:space-between;align-items:center;g
       <img src="assets/robot_cabeza_icono.png" alt="">
       EDUSINTEK <span class="tag-vip">VIP</span>
     </a>
-    <span class="chip"><span class="dot"></span>Intensivo + VIP · 2 NOV</span>
+    <a class="chip" href="#comunidad"><span class="dot live"></span>Grupo gratis</a>
     <a class="btn btn-primary js-wa" href="#precio">Únete<span class="hide-sm"> al intensivo</span></a>
   </div>
 </header>
@@ -370,20 +384,18 @@ footer.site .row{display:flex;justify-content:space-between;align-items:center;g
   <div class="wrap hero-grid">
     <div>
       <div class="eyebrow">Intensivo + VIP · Sintéticos</div>
-      <h1 class="headline">Aprende a encontrar<br><span class="key">zonas de entrada</span></h1>
-      <div class="sub">Clases intensivas desde el <b>lunes 2 de noviembre</b> · 8:00 p.m.</div>
-      <p class="lead">Clases intensivas en vivo con el profe Edu y acceso a la comunidad VIP para practicar cada día con señales del EK-BOT, scanner y journal. Boom, Crash y más índices sintéticos, paso a paso y sin complicaciones.</p>
+      <h1 class="headline">Trading sencillo,<br><span class="key">paso a paso</span></h1>
+      <div class="sub">La forma más fácil de <b>entender el mercado</b> y encontrar zonas de entrada</div>
+      <p class="lead">Clases en vivo con el profe Edu y una comunidad VIP para practicar cada día con señales del EK-BOT, scanner y journal. Boom, Crash y más índices sintéticos, sin complicaciones.</p>
+      <a class="tg-band" href="https://t.me/BoomCrashEduSintec" target="_blank" rel="noopener">
+        <img src="assets/telegram.png" alt="" width="256" height="256">
+        <span class="tg-text"><b>Grupo GRATIS en Telegram</b><small>Entra sin costo y conoce cómo trabajamos</small></span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
       <div class="ctas">
-        <a class="btn btn-primary js-wa" href="#precio">Quiero entrar · Hablar con Yeri
+        <a class="btn btn-primary js-wa" href="#precio">Quiero el VIP · Hablar con Yeri
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn btn-ghost" href="#horarios">Ver horario en mi país</a>
-      </div>
-      <div class="countdown" id="countdown" aria-live="polite">
-        <div class="cd-box"><b data-cd="d">--</b><span>DÍAS</span></div>
-        <div class="cd-box"><b data-cd="h">--</b><span>HORAS</span></div>
-        <div class="cd-box"><b data-cd="m">--</b><span>MIN</span></div>
-        <div class="cd-box"><b data-cd="s">--</b><span>SEG</span></div>
-        <div class="cd-label">Para la<br><strong>primera clase</strong></div>
+        <a class="btn btn-ghost" href="#incluye">Ver qué incluye</a>
       </div>
     </div>
     <div class="robot-wrap">
@@ -394,10 +406,31 @@ footer.site .row{display:flex;justify-content:space-between;align-items:center;g
 
 <div class="ticker" aria-hidden="true">
   <div class="ticker-track">
-    <span><i>●</i> Intensivo en vivo</span><span><i>●</i> Señales EK-BOT</span><span><i>●</i> Scanner</span><span><i>●</i> Journal</span><span><i>●</i> Boom · Crash</span><span><i>●</i> Deriv · MT5</span><span><i>●</i> Comunidad VIP</span><span><i>●</i> 2 nov · 8:00 p.m.</span>
-    <span><i>●</i> Intensivo en vivo</span><span><i>●</i> Señales EK-BOT</span><span><i>●</i> Scanner</span><span><i>●</i> Journal</span><span><i>●</i> Boom · Crash</span><span><i>●</i> Deriv · MT5</span><span><i>●</i> Comunidad VIP</span><span><i>●</i> 2 nov · 8:00 p.m.</span>
+    <span><i>●</i> Intensivo en vivo</span><span><i>●</i> Señales EK-BOT</span><span><i>●</i> Scanner</span><span><i>●</i> Journal</span><span><i>●</i> Boom · Crash</span><span><i>●</i> Deriv · MT5</span><span><i>●</i> Comunidad VIP</span><span><i>●</i> Grupo gratis en Telegram</span>
+    <span><i>●</i> Intensivo en vivo</span><span><i>●</i> Señales EK-BOT</span><span><i>●</i> Scanner</span><span><i>●</i> Journal</span><span><i>●</i> Boom · Crash</span><span><i>●</i> Deriv · MT5</span><span><i>●</i> Comunidad VIP</span><span><i>●</i> Grupo gratis en Telegram</span>
   </div>
 </div>
+
+<!-- ===================== COMUNIDAD GRATUITA ===================== -->
+<section class="sec" style="padding:72px 0 0" id="comunidad">
+  <div class="wrap">
+    <div class="card free reveal">
+      <img class="free-logo" src="assets/telegram.png" alt="Telegram" width="256" height="256">
+      <div>
+        <div class="eyebrow">Comunidad gratuita</div>
+        <h2 class="headline">Únete gratis a la comunidad <span class="key">en Telegram</span></h2>
+        <p>¿Todavía no te decides por el intensivo? Entra sin costo al canal de Telegram de EDUSINTEK: conoce cómo trabaja el profe Edu, entérate de las novedades del intensivo y forma parte de la comunidad de Boom y Crash.</p>
+      </div>
+      <div class="free-cta">
+        <span class="chip"><span class="dot live"></span>Gratis</span>
+        <a class="btn btn-primary" href="https://t.me/BoomCrashEduSintec" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.4 4.3L2.9 11.4c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.8.8.4 0 .6-.2.9-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.5zM9.7 14.6l-.4 3.9-1.4-4.6 9.4-5.9c.4-.3.8-.1.5.2z"/></svg>
+          Unirme gratis</a>
+        <span class="handle">t.me/BoomCrashEduSintec</span>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- ===================== PALABRAS DEL PROFE ===================== -->
 <section class="sec">
@@ -423,7 +456,7 @@ footer.site .row{display:flex;justify-content:space-between;align-items:center;g
       <div class="modules">
         <article class="card module reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg></div>
-          <div><h3>Clases intensivas en vivo <span class="tag-bot">INTENSIVO</span></h3><p>Desde el 2 de noviembre a las 8:00 p.m. (hora Colombia). Cómo marcar zonas, cuándo entrar y, sobre todo, cuándo esperar.</p></div>
+          <div><h3>Clases intensivas en vivo <span class="tag-bot">INTENSIVO</span></h3><p>En vivo con el profe Edu, a las 8:00 p.m. (hora Colombia). Cómo marcar zonas, cuándo entrar y, sobre todo, cuándo esperar.</p></div>
         </article>
         <article class="card module reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
@@ -473,7 +506,7 @@ footer.site .row{display:flex;justify-content:space-between;align-items:center;g
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="eyebrow">Horario de clases</div>
-      <h2 class="headline">Lunes 2 de noviembre, <span class="key">8:00 p.m.</span></h2>
+      <h2 class="headline">Clases en vivo, <span class="key">8:00 p.m.</span></h2>
       <p>La hora oficial es la de Colombia. Busca tu país y conéctate a tiempo.</p>
     </div>
     <div class="sched reveal">
@@ -559,7 +592,7 @@ footer.site .row{display:flex;justify-content:space-between;align-items:center;g
     <div class="steps reveal">
       <div class="step"><h3>Hablas con Yeri</h3><p>Le escribes por WhatsApp o Telegram y pagas tus $40 USD por AirTM o Binance Pay.</p></div>
       <div class="step"><h3>Activamos tu acceso</h3><p>Envías el comprobante y soporte te da entrada a las clases, al portal y a la comunidad.</p></div>
-      <div class="step hl"><h3>Intensivo desde el <b>2 de noviembre</b></h3><p>Clases en vivo a las 8:00 p.m. (Colombia): aprendes a marcar zonas de entrada.</p></div>
+      <div class="step hl"><h3>Clases <b>en vivo</b></h3><p>A las 8:00 p.m. (Colombia): aprendes a marcar zonas de entrada.</p></div>
       <div class="step"><h3>Practicas en el VIP</h3><p>Sigues las señales del EK-BOT, usas el scanner y registras todo en tu journal.</p></div>
     </div>
   </div>
@@ -613,14 +646,14 @@ footer.site .row{display:flex;justify-content:space-between;align-items:center;g
       </div>
       <article class="card tst feature reveal" style="grid-column:auto">
         <span class="chip"><span class="dot"></span>Testimonio · Resultado</span>
-        <blockquote>Estoy poniendo en práctica lo que he aprendido con el profe Edu. Sus estrategias son muy <span class="key">sencillas y efectivas</span>.</blockquote>
+        <blockquote>Sus estrategias son muy <span class="key">sencillas y efectivas</span>. Es una persona que realmente se interesa por nuestro aprendizaje.</blockquote>
         <footer>Alumno de la <b>comunidad VIP</b> · Historial de su MT5 del 27 de octubre</footer>
       </article>
     </div>
     <div class="tst-grid" style="margin-top:16px">
       <article class="card tst reveal">
         <span class="chip"><span class="dot"></span>Testimonio</span>
-        <blockquote>Ahora sé <span class="key">dónde entrar</span>.</blockquote>
+        <blockquote>Podemos tener la <span class="key">plena confianza</span> de que acá no nos van a estafar.</blockquote>
         <footer>Alumno de la <b>comunidad VIP</b></footer>
       </article>
       <article class="card tst reveal">
@@ -638,27 +671,6 @@ footer.site .row{display:flex;justify-content:space-between;align-items:center;g
   </div>
 </section>
 
-<!-- ===================== COMUNIDAD GRATUITA ===================== -->
-<section class="sec" style="padding-top:0" id="comunidad">
-  <div class="wrap">
-    <div class="card free reveal">
-      <img class="free-logo" src="assets/telegram.png" alt="Telegram" width="256" height="256">
-      <div>
-        <div class="eyebrow">Comunidad gratuita</div>
-        <h2 class="headline">Únete gratis a la comunidad <span class="key">en Telegram</span></h2>
-        <p>¿Todavía no te decides por el intensivo? Entra sin costo al canal de Telegram de EDUSINTEK: conoce cómo trabaja el profe Edu, entérate de las novedades del intensivo y forma parte de la comunidad de Boom y Crash.</p>
-      </div>
-      <div class="free-cta">
-        <span class="chip"><span class="dot live"></span>Gratis</span>
-        <a class="btn btn-primary" href="https://t.me/BoomCrashEduSintec" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.4 4.3L2.9 11.4c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.8.8.4 0 .6-.2.9-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.5zM9.7 14.6l-.4 3.9-1.4-4.6 9.4-5.9c.4-.3.8-.1.5.2z"/></svg>
-          Unirme gratis</a>
-        <span class="handle">t.me/BoomCrashEduSintec</span>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ===================== PRECIO Y PAGO ===================== -->
 <section class="sec sec-alt" id="precio">
   <div class="wrap">
@@ -669,11 +681,11 @@ footer.site .row{display:flex;justify-content:space-between;align-items:center;g
     </div>
     <div class="price-grid">
       <div class="card price reveal">
-        <span class="chip"><span class="dot"></span>Intensivo + VIP · 2 nov</span>
+        <span class="chip"><span class="dot"></span>Intensivo + VIP</span>
         <div class="amount">$40 <small>USD</small></div>
         <p class="muted">Un solo pago: clases intensivas + 30 días de comunidad VIP.</p>
         <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Clases intensivas en vivo desde el 2 de noviembre, 8:00 p.m. (COL)</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Clases intensivas en vivo, 8:00 p.m. (COL)</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Señales en vivo del EK-BOT</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Scanner de índices sintéticos</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Journal con rendimiento y tasa de acierto</li>
@@ -755,9 +767,9 @@ footer.site .row{display:flex;justify-content:space-between;align-items:center;g
       <h2 class="headline">Lo que <span class="key">más nos preguntan</span></h2>
     </div>
     <div class="faq reveal">
-      <details><summary>¿Qué es el Intensivo + VIP?</summary><p>Son dos partes en un solo acceso. El <b>intensivo</b> son clases en vivo con el profe Edu, desde el lunes 2 de noviembre, donde aprendes el método para encontrar zonas de entrada en índices sintéticos. El <b>VIP</b> es la comunidad y el portal de miembros donde sigues practicando: señales del EK-BOT, scanner, journal de operaciones y anuncios. La idea es que no te quedes solo con la teoría, sino que tengas dónde aplicarla todos los días.</p></details>
+      <details><summary>¿Qué es el Intensivo + VIP?</summary><p>Son dos partes en un solo acceso. El <b>intensivo</b> son clases en vivo con el profe Edu donde aprendes el método para encontrar zonas de entrada en índices sintéticos. El <b>VIP</b> es la comunidad y el portal de miembros donde sigues practicando: señales del EK-BOT, scanner, journal de operaciones y anuncios. La idea es que no te quedes solo con la teoría, sino que tengas dónde aplicarla todos los días.</p></details>
       <details><summary>¿Cuánto cuesta y qué incluye el pago?</summary><p>El acceso cuesta <b>$40 USD</b> en un solo pago. Incluye las clases intensivas en vivo y 30 días de comunidad VIP con todas sus herramientas: señales en vivo del EK-BOT, scanner, journal y anuncios. No hay cobros escondidos: el precio es el mismo para todos.</p></details>
-      <details><summary>¿Cuándo y a qué hora son las clases?</summary><p>El intensivo arranca el <b>lunes 2 de noviembre a las 8:00 p.m., hora de Colombia</b> (7:00 p.m. en México, 9:00 p.m. en Venezuela y Bolivia, 10:00 p.m. en Chile y Argentina). Más arriba tienes la tabla completa por país y tu hora local calculada automáticamente. Las clases son 100 % virtuales: te conectas desde el celular o el computador.</p></details>
+      <details><summary>¿Cuándo y a qué hora son las clases?</summary><p>Las clases en vivo son a las <b>8:00 p.m., hora de Colombia</b> (7:00 p.m. en México, 9:00 p.m. en Venezuela y Bolivia, 10:00 p.m. en Chile y Argentina). Más arriba tienes la tabla completa por país y tu hora local calculada automáticamente. Las clases son 100 % virtuales: te conectas desde el celular o el computador.</p></details>
       <details><summary>¿Necesito experiencia previa?</summary><p>No. El intensivo va paso a paso: qué son los índices sintéticos, cómo leer el gráfico, cómo marcar una zona y cuándo tiene sentido entrar. Si nunca has operado, empiezas desde la base. Si ya operas Boom y Crash, te ayuda a ordenar tu criterio y a dejar de entrar sin un plan.</p></details>
       <details><summary>¿Qué mercados vamos a operar?</summary><p>Nos enfocamos en los <b>índices sintéticos</b>: principalmente Boom y Crash, y también otros índices sintéticos. Son mercados que están disponibles las 24 horas, todos los días, lo que te permite practicar en el horario que mejor te quede. El método de zonas de entrada se aplica a todos ellos.</p></details>
       <details><summary>¿Con qué bróker y plataforma se trabaja?</summary><p>Operamos principalmente con <b>Deriv</b> como bróker y <b>MetaTrader 5 (MT5)</b> como plataforma, que puedes usar desde el computador o el celular. El método también funciona en otros brókers y plataformas que ofrecen índices sintéticos. En las clases te mostramos cómo dejar todo listo para empezar.</p></details>
@@ -776,8 +788,8 @@ footer.site .row{display:flex;justify-content:space-between;align-items:center;g
   <div class="wrap reveal">
     <img src="assets/robot_cabeza_icono.png" alt="">
     <div class="eyebrow">Intensivo + VIP</div>
-    <h2 class="headline" style="margin-top:20px">Empezamos el<br><span class="key">lunes 2 de noviembre</span></h2>
-    <p>8:00 p.m., hora de Colombia. Aprende a encontrar zonas de entrada, sin complicaciones y con el acompañamiento del profe Edu.</p>
+    <h2 class="headline" style="margin-top:20px">Trading sencillo<br><span class="key">empieza hoy</span></h2>
+    <p>Aprende a encontrar zonas de entrada, sin complicaciones y con el acompañamiento del profe Edu.</p>
     <a class="btn btn-primary js-wa" href="#precio">Únete por $40 USD · Hablar con Yeri</a>
   </div>
 </section>
@@ -795,42 +807,26 @@ footer.site .row{display:flex;justify-content:space-between;align-items:center;g
   </div>
 </footer>
 
-<div class="mobile-cta"><a class="btn btn-primary js-wa" href="#precio">Únete por $40 · Hablar con Yeri</a></div>
+<div class="mobile-cta"><a class="btn btn-tg" href="https://t.me/BoomCrashEduSintec" target="_blank" rel="noopener"><img src="assets/telegram.png" alt="">Grupo gratis</a><a class="btn btn-primary js-wa" href="#precio">VIP $40 · Yeri</a></div>
 
 <script>
 // Datos editables
 const WHATSAPP = "573219422210";
-const WA_MSG = "Hola Yeri, quiero unirme al Intensivo + VIP de EDUSINTEK que inicia el 2 de noviembre.";
-const START = new Date("2026-11-02T20:00:00-05:00"); // 8:00 p.m. hora de Colombia
+const WA_MSG = "Hola Yeri, quiero unirme al Intensivo + VIP de EDUSINTEK.";
+const CLASS_HOUR_UTC = 1; // 8:00 p.m. hora de Colombia (UTC−5) = 01:00 UTC del día siguiente
 
 // Todos los botones de inscripción llevan al WhatsApp de Yeri
 const waUrl = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(WA_MSG);
 document.querySelectorAll("a.js-wa").forEach(a => { a.href = waUrl; a.target = "_blank"; a.rel = "noopener"; });
 
-// Hora local del visitante
+// Hora de la clase en la zona del visitante
 try {
-  document.getElementById("localTime").textContent = START.toLocaleString("es", {
-    weekday:"long", day:"numeric", month:"long", hour:"numeric", minute:"2-digit", timeZoneName:"short"
+  const now = new Date();
+  const classTime = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), CLASS_HOUR_UTC, 0));
+  document.getElementById("localTime").textContent = classTime.toLocaleTimeString("es", {
+    hour:"numeric", minute:"2-digit", timeZoneName:"short"
   });
 } catch {}
-
-// Cuenta regresiva
-const cd = {d:0,h:0,m:0,s:0};
-const els = {};
-document.querySelectorAll("[data-cd]").forEach(e => els[e.dataset.cd] = e);
-function tick(){
-  let diff = Math.max(0, START - new Date());
-  if (diff === 0){
-    document.getElementById("countdown").innerHTML = '<span class="chip"><span class="dot live"></span>El intensivo ya comenzó · Únete hoy</span>';
-    return clearInterval(timer);
-  }
-  cd.d = Math.floor(diff/864e5); diff %= 864e5;
-  cd.h = Math.floor(diff/36e5);  diff %= 36e5;
-  cd.m = Math.floor(diff/6e4);   diff %= 6e4;
-  cd.s = Math.floor(diff/1e3);
-  for (const k in cd) els[k].textContent = String(cd[k]).padStart(2,"0");
-}
-const timer = setInterval(tick, 1000); tick();
 
 // Copiar correo de AirTM
 document.querySelectorAll(".copy-btn[data-copy]").forEach(b => b.addEventListener("click", async () => {
